@@ -1,0 +1,18 @@
+# Build outputs & release packages
+dist/
+.build/
+.swiftpm/
+
+# macOS system metadata
+.DS_Store
+._*
+*.swp
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+
+# Local environment / secrets (never commit!)
+.env
+*.local
+*.secret
