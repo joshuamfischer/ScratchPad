@@ -4,6 +4,28 @@ A lightweight, native macOS desktop scratch pad styled like a flippable **3×5 i
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/card-front.png" alt="ScratchPad Front — 3x5 Lined Index Card" /><br />
+      <sub><strong>Front:</strong> Write, tag, attach files, or dictate notes</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/card-back.png" alt="ScratchPad Back — Searchable Notes Database" /><br />
+      <sub><strong>Back:</strong> Flip the corner for multi-term search &amp; multi-tag filtering</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="ScratchPad Settings — 60-Second Google Sheets Setup" width="460" /><br />
+  <sub><strong>Settings:</strong> Keychain-encrypted Secret Token &amp; 60-second Google Sheets connection</sub>
+</p>
+
+---
+
 ## Features
 
 - **Persistent 3×5 Index Card**: Sits as a draggable miniature notecard on your desktop and expands left-to-right from its top-left corner. Runs as a full macOS app (Dock, `⌘Tab`, and Mission Control selectable) with a custom landscape notecard menu bar icon and a smart global shortcut (**`⌃⌥Space`** by default, customizable in Settings).
